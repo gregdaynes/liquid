@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"time"
 
-	yaml "gopkg.in/yaml.v2"
+	yaml "go.yaml.in/yaml/v4"
 )
 
 // A TypeError is an error during type conversion.

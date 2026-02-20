@@ -1,10 +1,12 @@
-module github.com/osteele/liquid
+module github.com/gregdaynes/liquid
 
 go 1.24.0
 
 require (
+	github.com/osteele/liquid v1.7.0
 	github.com/osteele/tuesday v1.0.3
 	github.com/stretchr/testify v1.11.1
+	go.yaml.in/yaml/v4 v4.0.0-rc.4
 	golang.org/x/tools v0.38.0
 	gopkg.in/yaml.v2 v2.4.0
 )

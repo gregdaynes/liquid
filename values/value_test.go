@@ -3,7 +3,7 @@ package values
 import (
 	"testing"
 
-	yaml "gopkg.in/yaml.v2"
+	yaml "go.yaml.in/yaml/v4"
 
 	"github.com/stretchr/testify/require"
 )

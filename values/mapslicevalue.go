@@ -1,7 +1,7 @@
 package values
 
 import (
-	yaml "gopkg.in/yaml.v2"
+	yaml "go.yaml.in/yaml/v4"
 )
 
 type mapSliceValue struct {

@@ -353,7 +353,6 @@ specification. Contributions of any kind welcome!
 | Package                                             | Author          | Description          | License            |
 |-----------------------------------------------------|-----------------|----------------------|--------------------|
 | [Ragel](http://www.colm.net/open-source/ragel/)     | Adrian Thurston | scanning expressions | MIT                |
-| [gopkg.in/yaml.v2](https://github.com/go-yaml/yaml) | Canonical       | MapSlice             | Apache License 2.0 |
 
 Michael Hamrah's [Lexing with Ragel and Parsing with Yacc using
 Go](https://medium.com/@mhamrah/lexing-with-ragel-and-parsing-with-yacc-using-go-81e50475f88f)
